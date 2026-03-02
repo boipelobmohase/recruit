@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTech SA Login</title>
+
+ <style>
+     * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    ;
+    background: linear-gradient(to left, rgb(15, 51, 149), #ffffff);
+    color: white;
+    position: relative;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 50px;
+    width: 100px;
+}
+
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    height: 3px;
+    width: 25px;
+    background-color: white;
+    margin: 4px 0;
+    border-radius: 2px;
+}
+
+
+@media screen and (max-width: 768px) {
+    .nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #007bff;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav.active {
+        display: block;
+    }
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("images/OIP.webp") no-repeat center center/cover;
+    filter: blur(8px);          
+    transform: scale(1.1);      
+    z-index: -1;                
+}
+       
+.outer-container{
+            display: flex;
+            padding: 50px;
+            margin: 0 auto;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0);
+        }
+        .main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 0px; 
+    width: 10px;
+    }
+.login-box {
+            width: 350px;
+            margin-left: auto;
+             margin-right: auto;
+             margin-top: 50px;
+             background: rgba(255, 255, 255, 0.15);
+            padding: 50px;
+            border-radius: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.1);
+            color: white;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        .login-box h2{
+            margin-bottom: 25px;
+            font-weight: 500;
+            text-align: center;
+        }
+        .login-box input{
+            width: 100%;
+            padding: 12px 15px;
+            margin: 10px auto;
+            display: block;
+            border: none;
+            border-radius: 25px;
+            outline: none;
+            background: white;
+            box-shadow: 0 4px 8px rgb(22, 103, 153);
+            font-size: 14px;
+        }
+        .login-box button {
+            width:60%;
+            padding: 12px;
+            margin: 10px auto;
+            display: block;
+            margin-top: 20px;
+            border: none;
+            border-radius: 25px;
+            background: #0cccd3;
+            color: black;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .login-box button:hover{
+            background: #08263f;
+        }
+        .login-image {
+           width: 70px;      
+           height: auto;
+           margin: 15px 0;       
+           display: block;
+           object-fit: contain;
+        }
+        .forgot {
+            margin-top: 15px;
+            font-size: 14px;
+            text-align: center;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .forgot a {
+            color: #961515;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .forgot a:hover{
+            text-decoration: underline;
+        }
+
+ </style>
+</head>
+<body>
+     <header class="header">
+    <div class="logo">
+        <img src="images/Picture1.png" alt="Logo" />
+        
+    </div>
+    <a href="menu.html" id="mobile-menu">
+        <div class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </a>
+
+  
+</header>
+<div class="main-container"></div>
+   <div class="login-box">
+            <h2>SmartTech SA Employees Login</h2>
+            <img src="images/Login-PNG-Image-HD.png" alt="SmartTech SA Logo" class="login-image">
+            
+            <form onsubmit="window.location.href='access.html'; return false;">
+                <input type ="email" placeholder="Email Address" required>
+                <input type ="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+        <div class="forgot">
+            Forgot your login details? <br> Please contact <a href="admin_office@smarttechsa.co.za">admin_office@smarttectsa.co.za </a>
+        </div>
+        </div>
+        </div>
+    
+</body>
+</html>

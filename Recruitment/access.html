@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard - Applications</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    
+    }
+
+    body {
+        background: linear-gradient(to left, #0f3395, #ffffff);
+        display:flex;
+      justify-content:center;
+       padding-top:60px;
+    }
+
+    .dashboard-container {
+        width: 99%;
+        background: rgba(255, 255, 255, 0.95);
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+    }
+
+    .header h1 {
+        color: #0f3395;
+    }
+
+    .logout-btn {
+        padding: 8px 15px;
+        background-color: #0f3395;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .logout-btn:hover {
+        background-color: #09266f;
+    }
+
+    .search-bar {
+        margin-bottom: 20px;
+    }
+
+    .search-bar input {
+        width: 300px;
+        padding: 8px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+    }
+
+    table {
+        width: 99%;
+        margin: 0 auto;
+        border-collapse: collapse;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        background-color: white;
+        border-radius: 5px;
+       
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #0f3395;
+        color: white;
+    }
+    td {
+    font-size: 14px;
+    padding: 10px;
+}
+
+.email-cell {
+    max-width: 350px;        
+    word-break: break-all;  
+}
+
+    tr:hover {
+        background-color: #f2f2f2;
+    }
+
+    .status-pending {
+        color: orange;
+        font-weight: bold;
+    }
+
+    .status-approved {
+        color: green;
+        font-weight: bold;
+    }
+
+    .status-rejected {
+        color: red;
+        font-weight: bold;
+    }
+
+    .action-btn {
+        padding: 5px 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 12px;
+    }
+
+    .view-btn {
+        background-color: #3498db;
+        color: white;
+    }
+
+
+    .action-btn:hover {
+        opacity: 0.8;
+    }
+     
+</style>
+
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <div class="header">
+        <h1>Admin Dashboard</h1>
+        <a href="dashboard.html"><button class="logout-btn">Logout</button></a>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search applications...">
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Application ID</th>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Position Applied</th>
+                <th>Date Submitted</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Boipelo Mohase</td>
+                <td class="email-cell"> boipeloipeleng454@gmail.com</td>
+                <td>Electrical Apprentice</td>
+                <td>26 Feb 2026</td>
+                <td class="status-pending">Pending</td>
+                <td>
+                    <a href="status.html"><button class="action-btn view-btn">View</button></a>
+                
+                    
+                </td>
+            </tr>
+
+            
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>

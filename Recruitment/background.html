@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+
+ <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: linear-gradient(to left, rgb(15, 51, 149), #ffffff);
+    color: white;
+    position: relative;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 50px;
+    width: 100px;
+}
+
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    height: 3px;
+    width: 25px;
+    background-color: white;
+    margin: 4px 0;
+    border-radius: 2px;
+}
+
+
+@media screen and (max-width: 768px) {
+    .nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #007bff;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav.active {
+        display: block;
+    }
+}
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],    
+input[type="tel"],
+input[type="date"],
+select,
+input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;   
+   
+}
+
+button:hover {
+    background-color: #0056b3;
+    
+}
+.section-title {
+    text-align: center;      
+    margin-top: 20px;        
+    font-size: 24px;        
+    font-weight: bold;       
+}
+
+
+
+
+ </style>
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+        <img src="images/Picture1.png" alt="Logo" />
+       
+    </div>
+    <a href="menu.html" id="mobile-menu">
+        <div class="menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </a>
+
+   
+</header>
+    
+    <h2 class="section-title">Job Information</h2>
+    <form action="/submit-application" method="post">
+
+        <label for="position">Position Applying For:</label><br>
+        <select id="position" name="position" required>
+        <option value="">-- Select Position --</option>
+        <option value="Software Developer">Software Developer</option>
+        <option value="Electrical Engineer">Electrical Engineer</option>
+        <option value="Internship">Internship</option>
+        <option value="Administrator">Administrator</option>
+        <option value="Technician">Technician</option>
+        <option value="General Worker">General Worker</option>
+       </select>
+       <br><br>
+
+       <label for="type">Employment Type:</label><br>
+        <select id="type" name="employment_type" required>
+         <option value="">-- Select Employment Type --</option>
+         <option value="Full-time">Full-time</option>
+         <option value="Part-time">Part-time</option>
+         <option value="Internship">Internship</option>
+         <option value="Contract">Contract</option>
+        </select>
+        <br><br>
+
+        <label for="start date">Available start Date:</label><br>
+        <input type="date" id="start_date" name="start_date"><br><br>
+
+        <label for="notice">Notice Period:</label><br>
+        <input type="text" id="notice" name="notice" required><br><br>
+
+        <label for="status">Current Employment Status:</label><br>
+        <input type="text" id="status" name="status" required><br><br>
+        
+        <label for="salary">Current Salary:</label><br>
+        <select id="salary" name="current_salary" required>
+         <option value="">-- Select Current Salary --</option>
+         <option value="Under R5,000">Under R5,000</option>
+         <option value="R5,000 - R10,000">R5,000 - R10,000</option>
+         <option value="R10,001 - R15,000">R10,001 - R15,000</option>
+         <option value="R15,001 - R25,000">R15,001 - R25,000</option>
+         <option value="R25,001 - R35,000">R25,001 - R35,000</option>
+         <option value="R35,001 - R45,000">R35,001 - R45,000</option>
+        </select>
+        <br><br>
+
+        <label for="salary2">Expected Salary:</label><br>
+        <select id="expected_salary" name="expected_salary" required>
+         <option value="">-- Select Expected Salary --</option>
+         <option value="Under R5,000">Under R5,000</option>
+         <option value="R5,000 - R10,000">R5,000 - R10,000</option>
+         <option value="R10,001 - R15,000">R10,001 - R15,000</option>
+         <option value="R15,001 - R25,000">R15,001 - R25,000</option>
+         <option value="R25,001 - R35,000">R25,001 - R35,000</option>
+         <option value="R35,001 - R45,000">R35,001 - R45,000</option>
+        </select>
+        <br><br>
+
+        <label for="relocate">Willing to Relocate:</label><br>
+        <select id="relocate" name="willing_to_relocate" required>
+         <option value="">-- Select --</option>
+         <option value="Yes">Yes</option>
+         <option value="No">No</option>
+        </select>
+        <br><br>
+
+        <h3>Work Experience </h3>
+
+        <label for="company">Company Name:</label><br>
+        <input type="text" id="company" name="recent_employer"><br><br>
+        <label for="role">Job Title/Role:</label><br>
+        <input type="text" id="role" name="recent_role"><br><br>
+        <label for="type">Employment Type:</label><br>
+        <select id="type" name="employment_type" required>
+         <option value="">-- Select Employment Type --</option>
+         <option value="Full-time">Full-time</option>
+         <option value="Part-time">Part-time</option>
+         <option value="Internship">Internship</option>
+         <option value="Contract">Contract</option>
+        </select>
+        <br><br>
+        <label for="start">Start Date:</label><br>
+        <input type="date" id="start" name="work_start_date"><br><br>
+        <label for="end">End Date:</label><br>              
+        <input type="date" id="end" name="work_end_date"><br><br>
+
+        <label for="experience">Years of Work Experience:</label><br>
+        <select id="experience" name="work_experience" required>    
+            <option value="">-- Select Years of Work Experience --</option>
+            <option value="0-1 years">0-1 years</option>
+            <option value="2-3 years">2-3 years</option>
+            <option value="4-5 years">4-5 years</option>
+            <option value="6-10 years">6-10 years</option>
+            <option value="10+ years">10+ years</option>
+        </select>
+        <br><br>
+
+        <label for="currently_employed">Currently Employed:</label><br>
+        <select id="currently_employed" name="currently_employed" required>
+         <option value="">-- Select --</option>
+         <option value="Yes">Yes</option>
+         <option value="No">No</option>
+        </select>
+        <br><br>
+
+        <label for="reason">Key Responsibilities:</label><br>
+        <input type="text" id="reason" name="key_responsibilities"><br><br>
+
+        <label for="reason">Reason for Leaving:</label><br>
+        <input type="text" id="reason" name="reason_for_leaving"><br><br>   
+
+
+
+       <div class="button-group">
+    <a href="apply.html">
+        <button type="button">Preview</button>
+    </a>
+
+    <a href="education.html">
+        <button type="button">Next</button>
+    </a>
+</div>
+    </form>
+    
+</body>
+</html>
